@@ -1,0 +1,8 @@
+# Added by cargo
+
+/target
+
+# dev tools
+.agents
+.gutctags
+.envrc
